@@ -1,0 +1,3 @@
+enum DoorState {
+     OPEN, CLOSED
+}
